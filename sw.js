@@ -1,5 +1,5 @@
 const CACHE = 'ledger-v1';
-const ASSETS = ['/', '/index.html', '/manifest.json'];
+const ASSETS = ['/ledger/', '/ledger/index.html', '/ledger/manifest.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
